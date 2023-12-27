@@ -7,7 +7,7 @@
 
 | functions | average cost time(ms) | max cost time(ms) | min cost time(ms) |
 |-----------|-----------------------|-------------------|-------------------|
-|decode-ffio|13.06                  |42.28              |8.08               | 
+|decode-ffio|15.84                  |42.28              |8.08               | 
 |decode-C   |14.34                  |40.43              |7.00               |
 |decode-py-convertor|**1.49**               |2.63                |1.02               |
 |encode-ffio|11.96                  |22.65               |10.37              |
