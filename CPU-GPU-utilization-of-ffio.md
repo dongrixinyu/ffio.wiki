@@ -31,5 +31,5 @@ Here is a table describe the usage of GPU(nvidia) based on different conditions.
 | image-size | hw_decoding | hw_yuv->rgb | hw_encoding | hw_rgb->yuv |GPU usage |
 |------------|-------------|-------------|-------------|-------------|----------|
 | 1280*720   | ☑          |☑            |☑            |☑           |407M      |
-| 1280*720   |
+| 1280*720   | ☑          |☑            |              |             |234M     |
 
