@@ -34,3 +34,4 @@ Here is a table describe the usage of GPU(nvidia) based on different conditions.
 | 1280*720   | ☑          |☑            |              |             |234M     |
 | 1920*1080   | ☑          |☑            |☑            |☑           |487M      |
 | 1920*1080   | ☑          |☑            |              |             |268M     |
+| 1920*1080   | ☑          |             |              |             |161M     |
