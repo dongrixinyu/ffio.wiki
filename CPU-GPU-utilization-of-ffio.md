@@ -20,3 +20,15 @@ When it comes to 6-stream parallel decoding:
 - With GPU: CPU usage stabilizes at nearly 100% across all 8 cores, and the resulting video stream is almost smooth.
 - With CPU: The total CPU usage fluctuates between 40% and 80%, but the video is more stuttered compared to using GPU.
 In my case, I might opt for the GPU solution as it appears more stable, although it seems not so friendly to energy efficiency
+
+
+## GPU usage statistics
+
+There are two steps containing the use of GPU, decoding and encoding video streams respectively. For each step, there are 2 parts using GPU, h264 and pixel format conversion.
+
+Here is a table describe the usage of GPU(nvidia) based on different conditions.
+
+| image-size | hw_decoding | hw_yuv->rgb | hw_encoding | hw_rgb->yuv |GPU usage |
+|------------|-------------|-------------|-------------|-------------|----------|
+| 1280*720   | [x]
+
