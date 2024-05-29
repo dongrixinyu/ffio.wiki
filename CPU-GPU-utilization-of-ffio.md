@@ -34,8 +34,11 @@ Here is a table describe the usage of GPU(nvidia) based on different conditions.
 | 1280*720   | ☑          |☑            |              |             |234M     |13% core   | 
 | 1280*720   | ☑          |            |              |             |131M       |28% core   |
 | 1280*720   |             |            |              |             |0          |47% core   |
+| 1280*720   |             |☑            |              |             |103M         |47% core   |
 | 1920*1080   | ☑          |☑            |☑            |☑           |487M      |
 | 1920*1080   | ☑          |☑            |              |             |268M     |23% core   |
 | 1920*1080   | ☑          |             |              |             |161M     |44% core   |
 | 1920*1080   |           |             |              |             |0         |83% core   |
-| 1920*1080   |           |☑            |              |             |107M         |100% core   |
+| 1920*1080   |           |☑            |              |             |107M         |83% core   |
+
+- when set `hw_enabled=False` and `pix_fmt_hw_enabled=True` the cpu consumption seems more than pure CPU. It MAY caused by the `cudaMalloc` method.
