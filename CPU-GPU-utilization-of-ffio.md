@@ -26,7 +26,7 @@ In my case, I might opt for the GPU solution as it appears more stable, although
 
 There are two steps containing the use of GPU, decoding and encoding video streams respectively. For each step, there are 2 parts using GPU, h264 and pixel format conversion.
 
-Here is a table describe the usage of GPU(nvidia) based on different conditions.
+Here is a table describe the usage of GPU(nvidia) based on different conditions.(framerates are both 25fps)
 
 | image-size | hw_decoding | hw_yuv->rgb | hw_encoding | hw_rgb->yuv |GPU usage | CPU usage |
 |------------|-------------|-------------|-------------|-------------|----------|-----------|
