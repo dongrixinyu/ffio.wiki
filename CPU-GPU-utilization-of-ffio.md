@@ -35,5 +35,6 @@ Here is a table describe the usage of GPU(nvidia) based on different conditions.
 | 1280*720   | ☑          |            |              |             |131M       |28% core   |
 | 1280*720   |             |            |              |             |0          |47% core   |
 | 1920*1080   | ☑          |☑            |☑            |☑           |487M      |
-| 1920*1080   | ☑          |☑            |              |             |268M     |
-| 1920*1080   | ☑          |             |              |             |161M     |
+| 1920*1080   | ☑          |☑            |              |             |268M     |23% core   |
+| 1920*1080   | ☑          |             |              |             |161M     |44% core   |
+| 1920*1080   |           |             |              |             |0         |83% core   |
