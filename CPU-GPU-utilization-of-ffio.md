@@ -28,11 +28,12 @@ There are two steps containing the use of GPU, decoding and encoding video strea
 
 Here is a table describe the usage of GPU(nvidia) based on different conditions.
 
-| image-size | hw_decoding | hw_yuv->rgb | hw_encoding | hw_rgb->yuv |GPU usage |
-|------------|-------------|-------------|-------------|-------------|----------|
+| image-size | hw_decoding | hw_yuv->rgb | hw_encoding | hw_rgb->yuv |GPU usage | CPU usage |
+|------------|-------------|-------------|-------------|-------------|----------|-----------|
 | 1280*720   | ☑          |☑            |☑            |☑           |407M      |
-| 1280*720   | ☑          |☑            |              |             |234M     |
-| 1280*720   | ☑          |            |              |             |131M     |
+| 1280*720   | ☑          |☑            |              |             |234M     |13% core   | 
+| 1280*720   | ☑          |            |              |             |131M       |28% core   |
+| 1280*720   |             |            |              |             |0          |47% core   |
 | 1920*1080   | ☑          |☑            |☑            |☑           |487M      |
 | 1920*1080   | ☑          |☑            |              |             |268M     |
 | 1920*1080   | ☑          |             |              |             |161M     |
