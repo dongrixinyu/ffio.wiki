@@ -41,4 +41,5 @@ Here is a table describe the usage of GPU(nvidia) based on different conditions.
 | 1920*1080   |           |             |              |             |0         |83% core   |
 | 1920*1080   |           |☑            |              |             |107M         |83% core   |
 
+- when set `hw_enabled=True` and `pix_fmt_hw_enabled=True`, the speed of pixel format conversion is largely accelerated.
 - when set `hw_enabled=False` and `pix_fmt_hw_enabled=True` the cpu consumption seems more than pure CPU. It MAY caused by the `cudaMalloc` method.
